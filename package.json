@@ -1,0 +1,24 @@
+{
+  "name": "aldi-qa-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright UI and API tests for the ALDI QA assignment",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "ui-test": "playwright test --project=ui",
+    "api-test": "playwright test --project=api"
+  },
+  "keywords": [],
+  "author": "Viktor Odri",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  }
+}
