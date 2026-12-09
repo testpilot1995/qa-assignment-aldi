@@ -6,7 +6,7 @@ UI and API tests with Playwright and TypeScript, plus manual testing documents.
 
 | Task | Where |
 |---|---|
-| Manual testing and bug report | [docs/manual-testing](docs/manual-testing/ALDI_Manual_Testing_Bug_Report.docx.pdf) |
+| Manual testing and bug report | [docs/manual-testing](docs/manual-testing/ALDI_Manual_Testing_Bug_Report.pdf) |
 | UI tests (Login) | `tests/ui` |
 | API tests (Tasks) | `tests/api` |
 | Bonus | [docs/bonus](docs/bonus/ALDI_Bonus.pdf) |
