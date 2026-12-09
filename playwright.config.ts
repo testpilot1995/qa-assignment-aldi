@@ -3,8 +3,7 @@ import { env } from './tests/config/env';
 
 export default defineConfig({
   testDir: './tests',
-  // Safe: every test creates its own data and cleans it up afterwards.
-  fullyParallel: true,
+  fullyParallel: false,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   reporter: [['list'], ['html', { open: 'never' }]],
