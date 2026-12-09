@@ -80,7 +80,7 @@ Task model:
 
 ## Design decisions
 
-- **Fully parallel run.** No test depends on data from another one. Each test also removes its own tasks, which makes the run order irrelevant.
+- ** No test depends on data from another one. Each test also removes its own tasks, which makes the run order irrelevant.
 - **`expect*` helpers in the page object.** They are reusable assertion steps built on web-first assertions that wait for the page. The spec still reads as the test flow. Actions and checks stay apart: `login()` only fills the form and clicks.
 - **Exact URL check.** The login check compares `url.pathname` with `/login`. A regex would also match a path like `/login-help`.
 - **PUT sends the full object.** PUT replaces the resource. The `TaskUpdate` type requires every field, so a partial body does not compile.
